@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShoppingList</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <header>
+      <h1>Shopping List</h1>
+    </header>
+    <main>
+      <!-- Add new item -->
+      <section class="addItem">
+        <label for="addItem">Add Items: <input type="text"></label>
+        <button>Add</button>
+      </section>
+      <!-- Check if an item exists -->
+      <section class="checkItem"><label for="checkItem"><input type="text"></label>
+        <button>Check Item in List</button>
+      </section>
+      <!-- Display the shopping list -->
+      <section class="shoppingListContainer">
+        <p>My Shopping List</p>
+        <div class="shoppingList">
+          <ol id="shopping-list">
+          </ol>
+        </div>
+        <p id="message"></p>
+      </section>
+      <!-- Delete the last item -->
+      <section class="deleteItem">
+        <button>Delete the Last Item</button>
+      </section>
+      <!-- Display example item object -->
+      <section class="exampleItem">
+        <p>Example Item in assignment requirement:</p>
+        <div id="item-display"></div>
+      </section>
+    </main>
+    <script src="main.js"></script>
+  </body>
+
+</html>
